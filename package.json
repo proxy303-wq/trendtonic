@@ -1,0 +1,13 @@
+{
+  "name": "trendtonic",
+  "version": "1.0.0",
+  "description": "TrendTonic — Instagram growth & trend intelligence studio for nutrition/lifestyle creators",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

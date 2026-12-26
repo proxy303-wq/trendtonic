@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TrendTonic — Instagram growth & trend intelligence for nutrition and lifestyle creators. Understand the algorithm, find what's trending, and generate content that reaches more people.">
+<title>TrendTonic — Instagram Growth & Trend Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-logo">⚡</div>
+      <div class="brand-text">
+        <span class="brand-name">TrendTonic</span>
+        <span class="brand-sub">Grow your reach</span>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <a class="nav-item active" data-view="radar"><span class="nav-ico">📡</span><span>Trend Radar</span></a>
+      <a class="nav-item" data-view="explorer"><span class="nav-ico">🔎</span><span>Explorer</span></a>
+      <a class="nav-item" data-view="bank"><span class="nav-ico">🧪</span><span>Content Bank</span></a>
+      <a class="nav-item" data-view="saved"><span class="nav-ico">💾</span><span>Saved</span></a>
+      <a class="nav-item" data-view="algorithm"><span class="nav-ico">🧠</span><span>Algorithm Bible</span></a>
+      <a class="nav-item" data-view="times"><span class="nav-ico">⏰</span><span>Best Times (IST)</span></a>
+      <a class="nav-item" data-view="calendar"><span class="nav-ico">📅</span><span>Calendar</span></a>
+      <a class="nav-item" data-view="nutrition"><span class="nav-ico">🥗</span><span>Nutrition Hub</span></a>
+      <a class="nav-item" data-view="lifestyle"><span class="nav-ico">🌿</span><span>Lifestyle Hub</span></a>
+      <a class="nav-item" data-view="engagement"><span class="nav-ico">💬</span><span>Engagement</span></a>
+      <a class="nav-item" data-view="playbook"><span class="nav-ico">📘</span><span>Playbook</span></a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="niche-switch">
+        <button class="niche-btn" data-niche="nutrition">🥗 Nutrition</button>
+        <button class="niche-btn" data-niche="lifestyle">🌿 Lifestyle</button>
+      </div>
+      <div class="live-indicator"><span class="dot" id="liveDot"></span><span id="liveStatus">Connecting…</span></div>
+      <div class="made-for">made for Sakshi</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div id="view" class="view" aria-live="polite"></div>
+  </main>
+</div>
+
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
