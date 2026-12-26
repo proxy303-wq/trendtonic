@@ -5,6 +5,24 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
+// Load .env (optional, gitignored) — must run BEFORE lib modules read process.env
+(function loadEnv() {
+  try {
+    var envPath = path.join(__dirname, '.env');
+    if (!fs.existsSync(envPath)) return;
+    fs.readFileSync(envPath, 'utf8').split(/\r?\n/).forEach(function (line) {
+      line = line.trim();
+      if (!line || line.charAt(0) === '#') return;
+      var i = line.indexOf('=');
+      if (i > 0) {
+        var k = line.slice(0, i).trim();
+        var v = line.slice(i + 1).trim().replace(/^["']|["']$/g, '');
+        if (!process.env[k]) process.env[k] = v;
+      }
+    });
+  } catch (e) { /* ignore */ }
+})();
+
 const algorithm = require('./data/algorithm');
 const tips = require('./data/tips');
 const bestTimes = require('./data/best-times');
