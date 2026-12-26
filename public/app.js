@@ -75,7 +75,7 @@
 
   function heatColor(v) {
     var light = 18 + (v / 100) * 30;
-    return "hsl(30, 55%, " + light.toFixed(0) + "%)";
+    return "hsl(348, 50%, " + light.toFixed(0) + "%)";
   }
 
   function scoreRingHtml(score) {
